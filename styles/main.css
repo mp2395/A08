@@ -1,0 +1,164 @@
+:root {
+    --accent-color: #800000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: calc(90% + 0.2vw); /* Fluid design (Step 16) */
+    width: 80%;
+    max-width: 1024px; /* Fluid design (Step 16) */
+    margin: 0 auto;
+    border: 2px solid var(--accent-color);
+    line-height: 1.5; /* Fluid design (Step 16) */
+}
+
+a:focus, a:hover {
+    font-style: italic;
+    color: var(--accent-color);
+}
+
+h1, h2, h3, p, ul {
+    padding-top: 0.25em; /* Adjusted for fluid line-height (Step 16) */
+    padding-bottom: 0.25em; /* Adjusted for fluid line-height (Step 16) */
+}
+
+ul {
+    margin-left: 2em;
+}
+
+h1 {
+    font-size: 150%;
+    color: var(--accent-color);
+}
+
+h2 {
+    font-size: 130%;
+    color: var(--accent-color);
+}
+
+h3 {
+    font-size: 105%;
+    color: var(--accent-color);
+}
+
+h3#celebrating,
+h1#speakers,
+h3#october,
+h3#november,
+h3#january {
+    color: black;
+}
+
+header {
+    background: linear-gradient(30deg, #f6bb73 0%, white 30%, white 65%, #f6bb73 100%);
+    border-bottom: 2px solid var(--accent-color);
+    overflow: auto;
+    padding-bottom: 0.5em;
+    line-height: 1.2; /* Adjusted for fluid line-height (Step 16) */
+}
+
+header img {
+    float: left;
+    margin: 0.75em 1em;
+    min-width: 40px; /* Scalable image (Step 17) */
+    max-width: 80px; /* Scalable image (Step 17) */
+    width: 100%; /* Scalable image (Step 17) */
+}
+
+header h2 {
+    font-size: 170%;
+    text-indent: 0;
+    padding-bottom: 0;
+}
+
+header h3 {
+    font-size: 130%;
+    font-style: italic;
+    text-indent: 0;
+    padding-bottom: 1em;
+}
+
+main {
+    clear: left;
+    padding: 0 1em 1em 1em;
+    display: flex; /* 2-column layout (Step 9) */
+}
+
+/* 2-column flex-basis (Step 10) */
+main aside {
+    flex-basis: 25%;
+    padding-right: 1em; /* Adjusted padding (Step 11, 15, 18) */
+}
+
+main section {
+    flex-basis: 75%;
+}
+
+/* General image styling for main content */
+main img {
+    border: 4px double var(--accent-color);
+    border-radius: 8px;
+    width: 100%; /* Makes all images in main fluid */
+}
+
+/* Guest speaker images size constraints (Step 17) */
+aside img {
+    max-width: 75px;
+    min-width: 40px;
+    width: 100%;
+}
+
+/* Featured/Speaker page main image size constraints and float (Step 14, 17) */
+main section img {
+    float: right; /* Float image to the right (Step 14) */
+    margin-left: 1em; /* Adjusted margin (Step 15, 18) */
+    min-width: 100px;
+    max-width: 250px;
+    width: 100%;
+}
+
+/* Style rule for the featured article border (Steps 12, 13) */
+.featured {
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+/* Styles for the speaker page section (Exercise 6-2, Steps 4-5) */
+.speaker h1 {
+    color: var(--accent-color);
+}
+
+.speaker h2 {
+    color: black;
+}
+
+.speaker p {
+    padding-top: 0.5em; 
+    padding-bottom: 0.5em;
+}
+
+blockquote {
+    font-style: italic;
+    padding-left: 1em;
+}
+
+footer {
+    background-color: var(--accent-color);
+}
+
+footer p {
+    text-align: center;
+    color: white;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.large {
+    font-size: 125%;
+}
